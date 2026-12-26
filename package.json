@@ -1,0 +1,16 @@
+{
+  "name": "k-pop-glow",
+  "version": "1.0.0",
+  "description": "Ultra-Luxury Korean Glass Skin Beauty E-Commerce Platform",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "admin": "node admin.js"
+  },
+  "dependencies": {
+    "cookie": "^0.6.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
